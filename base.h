@@ -70,7 +70,11 @@ namespace ENGINE {
         int distY;
         sRect  interSectHeadline;
         bool   _Dragging;
+
+    private:
+        void Init();
     };
+
 }
 
 #endif // BASE_H

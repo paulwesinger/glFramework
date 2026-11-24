@@ -4,12 +4,35 @@ using namespace ENGINE;
 
 Base::Base()
 {
-    _InstanceName = "Noname";
+    Init();
 }
 Base::~Base() {}
 
 void Base::Render() {}
 
+void Base::Init(){
+
+    _Pos.x = _Pos.y =0;
+    _Size.h = 1;_Size.w=1;
+
+     _InstanceName = "NoName";
+
+    _Color = glm::vec4(1.0,1.0,1.0,1.0);
+    _BackgroundColor = glm::vec4(0.0,0.0,0.0,1.0);
+    _DisableColor = glm::vec4(0.5,0.5,0.5,1.0);
+    _Enable = true;
+    // Standard Resolution
+    _ResX = 640;
+    _ResY = 480;
+    // hlpvars for drag
+    distX = 1;
+    distY = 1;
+    interSectHeadline.x = 0;
+    interSectHeadline.y = 0;
+    interSectHeadline.w = 1;
+    interSectHeadline.x = 1;
+    _Dragging = false;
+}
 
 //void Base::Render(){}
 
